@@ -1,0 +1,11 @@
+# Ignore Visual Studio temporary files
+.vs/
+*.user
+*.suo
+
+# Ignore Build results (Binaries)
+bin/
+obj/
+
+# Ignore User specific settings
+appsettings.Development.json
